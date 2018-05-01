@@ -1,1 +1,3 @@
-*Use the links on the right to navigate.*
+**Use the links on the right to navigate.**
+
+# Installation
