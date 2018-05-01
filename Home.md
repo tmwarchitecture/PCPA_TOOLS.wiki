@@ -2,7 +2,8 @@
 
 # LINKS
 ### Grasshopper
-[Grasshopper](Grasshopper)
+[Installation](Grasshopper)
+[Components](Grasshopper)
 
 ### Toolbar
 [Adding Layers](Grasshopper)
