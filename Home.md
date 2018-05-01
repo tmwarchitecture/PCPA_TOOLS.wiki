@@ -1,1 +1,1 @@
-Welcome to the PCPA_TOOLS wiki!
+*Use the links on the right to navigate.*
