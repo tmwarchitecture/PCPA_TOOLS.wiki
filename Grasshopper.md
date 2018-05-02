@@ -3,18 +3,17 @@ This is the page for custom PCPA Grasshopper components. [Check below](https://g
 # Installation
 To automatically load all PCPA Grasshopper components:
 1. Close all rhino sessions and reopen again.
-2. From the PCPA Dropdown menu, choose ‘Reload Standards’
+2. From the PCPA Dropdown menu, choose **Reload Standards**
 Note: Reload Standards will also change your default Rhino template
 3. Many things will then be imported. You should see for example “Loaded PCPA Geometry GH Components”
 Some things may fail or say “Broken”. Stay calm.
 
-4. Open grasshopper
-5. Warnings may appear (depends on how many grasshopper plugins you have already installed).
-%appdata%\Grasshopper\Libraries
+4. Open Grasshopper
+5. Warnings may appear (depends on how many grasshopper plugins you have already installed). This should only happen the first time you run **Reload Standards**
 
-***File Conflict*** Warning : Choose the **Delete** button on the left. For each pop-up
+**File Conflict** Warning : Choose the **Delete** button on the left. For each pop-up
 
-***Component ID conflict*** Warning : Choose the **Replace All** button. If this continues to come up when opening Grasshopper, paste **%appdata%\Grasshopper\Libraries** into windows explorer. Then delete the conflicting file (**00_PCPA Standard Set** should not be deleted).
+**Component ID conflict** Warning : Choose the **Replace All** button. If this continues to come up when opening Grasshopper, paste **%appdata%\Grasshopper\Libraries** into windows explorer. Then delete the conflicting file (**00_PCPA Standard Set** should not be deleted).
 ___
 # Components
 ## Escalator
