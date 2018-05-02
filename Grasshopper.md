@@ -1,4 +1,4 @@
-This is the page for custom PCPA Grasshopper components. [Check below](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper/_edit#components) for a list of all components and their use.
+This is the page for custom PCPA Grasshopper components. [Check below](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper#components) for a list of all components and their use.
 
 # Installation
 To automatically load all PCPA Grasshopper components:
