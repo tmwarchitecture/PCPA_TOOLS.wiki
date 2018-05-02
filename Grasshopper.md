@@ -10,10 +10,25 @@ Some things may fail or say “Broken”. Stay calm.
 4. Open grasshopper
 5. Warnings may appear 
 
+# Components
+###Escalator
+###Stair
 
-# DDD
-Data Driven Design
+# DDD - Data Driven Design
+###City Generator Snippet
+###Isovist Snippet
+###Street Generator Snippet
 
 # Geometry
+###3D Plane Box Snippet
+###Curve Boolean
+###Curve Midpoint
+###Curve Offset Direction
+###Frit Pattern Snippet
+###Is parallel surface snippet
+###Penrose snippet
 
 # Utilities
+###Insert values to empty branches
+###Stream Gate multiple snippet
+###Unit Check snippet
