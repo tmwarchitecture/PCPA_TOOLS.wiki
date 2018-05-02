@@ -1,4 +1,4 @@
-This is the page for custom PCPA grasshopper components.
+This is the page for custom PCPA Grasshopper components. [Check below](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper/_edit#components) for a list of all components and their use.
 
 # Installation
 To automatically load all PCPA Grasshopper components:
@@ -15,7 +15,7 @@ Some things may fail or say “Broken”. Stay calm.
 ***File Conflict*** Warning : Choose the **Delete** button on the left. For each pop-up
 
 ***Component ID conflict*** Warning : Choose the **Replace All** button. If this continues to come up when opening Grasshopper, paste **%appdata%\Grasshopper\Libraries** into windows explorer. Then delete the conflicting file (**00_PCPA Standard Set** should not be deleted).
-
+___
 # Components
 ## Escalator
 Parametric escalator
@@ -32,12 +32,12 @@ Inputs:
 * Pline or line
 * Width
 * Height
-
+___
 # DDD - Data Driven Design
 ### City Generator Snippet
 ### Isovist Snippet
 ### Street Generator Snippet
-
+___
 # Geometry
 ### 3D Plane Box Snippet
 ### Curve Boolean
@@ -46,12 +46,12 @@ Inputs:
 ### Frit Pattern Snippet
 ### Is parallel surface snippet
 ### Penrose snippet
-
+___
 # Utilities
 ### Insert values to empty branches
 ### Stream Gate multiple snippet
 ### Unit Check snippet
-
+___
 # PCPA Standard Set
 ### TT Toolbox
 ### Paneling Tools
