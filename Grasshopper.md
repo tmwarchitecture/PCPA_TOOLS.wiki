@@ -15,22 +15,8 @@ Some things may fail or say “Broken”. Stay calm.
 
 **Component ID conflict** Warning : Choose the **Replace All** button. If this continues to come up when opening Grasshopper, paste **%appdata%\Grasshopper\Libraries** into windows explorer. Then delete the conflicting file (**00_PCPA Standard Set** should not be deleted).
 ___
-# Components
-## Escalator
-Parametric escalator
-
-Inputs:
-
-* Line
-* Height
-## Stair
-Parametric stairs
-
-Inputs:
-
-* Pline or line
-* Width
-* Height
+# Database
+### Get Levels
 ___
 # DDD - Data Driven Design
 ### City Generator Snippet
@@ -50,6 +36,21 @@ ___
 ### Insert values to empty branches
 ### Stream Gate multiple snippet
 ### Unit Check snippet
+## Escalator
+Parametric escalator
+
+Inputs:
+
+* Line
+* Height
+## Stair
+Parametric stairs
+
+Inputs:
+
+* Pline or line
+* Width
+* Height
 ___
 # PCPA Standard Set
 ### TT Toolbox
