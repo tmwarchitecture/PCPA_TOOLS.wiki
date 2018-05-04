@@ -4,7 +4,7 @@
 ### Grasshopper
 [Installation](Grasshopper)
 
-[Components](Grasshopper)
+[Components](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper#database)
 
 ### Toolbar
 [Adding Layers](Grasshopper)
