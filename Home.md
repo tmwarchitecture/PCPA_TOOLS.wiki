@@ -6,7 +6,7 @@
 
 [Components](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper#database)
 
-## Toolbar
+## Rhino Toolbar
 [Installation](Rhino-Toolbar)
 
 [Features](Rhino-Toolbar)
