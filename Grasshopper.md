@@ -1,7 +1,7 @@
 This is the page for custom PCPA Grasshopper components. [Check below](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Grasshopper#components) for a list of all components and their use.
 
 # Installation
-To automatically load all PCPA Grasshopper components:
+To automatically load all PCPA Grasshopper components (must have the [PCPA Rhino Toolbar](https://github.com/tmwarchitecture/PCPA_TOOLS/wiki/Toolbar#installation)):
 1. Close all rhino sessions and reopen again.
 2. From the PCPA Dropdown menu, choose **Reload Standards**
 Note: Reload Standards will also change your default Rhino template
