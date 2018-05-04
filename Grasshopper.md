@@ -17,6 +17,7 @@ Some things may fail or say “Broken”. Stay calm.
 ___
 # Database
 ### Get Levels
+This will return the level data from the specified YAML file.
 ___
 # DDD - Data Driven Design
 ### City Generator Snippet
