@@ -18,6 +18,9 @@ Rhino Toolbar is a custom collection of buttons and dropdowns, connected to scri
 ## Project Levels
 
 ## SoftBIM
+### Stair
+Creates a 3D stair from a 2D line or polyline paths. Stair keeps risers <7" but then uses the input path length to get tread lengths.
+Does not currently support curved paths.
 
 ## Blocks
 
