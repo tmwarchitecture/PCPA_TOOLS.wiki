@@ -28,7 +28,7 @@ Renames a block instance to a new name. Default name has a date stamp prefix, an
 ### Super Explode
 Recursively explodes all blocks within a block.
 ### Populate
-Used to fill a randomly place blocks on a surface.
+Used to randomly place blocks on a surface.
 1) Select Surface (no polysurfaces or curves)
 2) Input the number of blocks to place on the surface
 3) Select the type of object to place. 3D People, 2D People, and 2D Trees will load blocks from the network and populate them on the surface. Custom Block will let you select a block already in your model (note: It will use the existing blocks origin point for locating on the surface, recommended to relocate the base point of that block to the center of the block).
