@@ -24,7 +24,14 @@ Rhino Toolbar is a custom collection of buttons and dropdowns, connected to scri
 ### Iterate Design Option
 Copies an existing block and creates a new one. It then places this new block onto a layer of the same name under '3_Design Options'. If the existing block has a number suffix, separated by a '_' the default name will count up one number for the new block. Default name will also default to have a prefix of today's date.
 ### Make Block Unique
+Renames a block instance to a new name. Default name has a date stamp prefix, and tries to add 1 to the suffix, if it is separated by an underscore.
 ### Super Explode
+Recursively explodes all blocks within a block.
 ### Populate
+Used to fill a randomly place blocks on a surface.
+1) Select Surface (no polysurfaces or curves)
+2) Input the number of blocks to place on the surface
+3) Select the type of object to place. 3D People, 2D People, and 2D Trees will load blocks from the network and populate them on the surface. Custom Block will let you select a block already in your model (note: It will use the existing blocks origin point for locating on the surface, recommended to relocate the base point of that block to the center of the block).
 
 ## Legacy
+Functions from the first version of the PCPA Toolbar.
