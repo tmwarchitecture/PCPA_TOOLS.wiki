@@ -16,3 +16,15 @@ Rhino Toolbar is a custom collection of buttons and dropdowns, connected to scri
 ## Project Info
 
 ## Project Levels
+
+## SoftBIM
+
+## Blocks
+
+### Iterate Design Option
+
+### Make Block Unique
+### Super Explode
+### Populate
+
+## Legacy
