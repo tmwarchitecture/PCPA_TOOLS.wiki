@@ -29,7 +29,7 @@ Copies an existing block and creates a new one. It then places this new block on
 ### Make Block Unique
 Renames a block instance to a new name. Default name has a date stamp prefix, and tries to add 1 to the suffix, if it is separated by an underscore.
 ### Super Explode
-Recursively explodes all blocks within a block.
+Recursively explodes a block and all blocks within.
 ### Populate
 Used to randomly place blocks on a surface.
 1) Select Surface (no polysurfaces or curves)
