@@ -22,7 +22,7 @@ Rhino Toolbar is a custom collection of buttons and dropdowns, connected to scri
 ## Blocks
 
 ### Iterate Design Option
-Copies an existing block and creates a new one. It then places this new block onto a layer of the same name under '3_Design Options'.
+Copies an existing block and creates a new one. It then places this new block onto a layer of the same name under '3_Design Options'. If the existing block has a number suffix, separated by a '_' the default name will count up one number for the new block. Default name will also default to have a prefix of today's date.
 ### Make Block Unique
 ### Super Explode
 ### Populate
