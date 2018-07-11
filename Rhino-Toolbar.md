@@ -35,6 +35,10 @@ Used to randomly place blocks on a surface.
 1) Select Surface (no polysurfaces or curves)
 2) Input the number of blocks to place on the surface
 3) Select the type of object to place. 3D People, 2D People, and 2D Trees will load blocks from the network and populate them on the surface. Custom Block will let you select a block already in your model (note: It will use the existing blocks origin point for locating on the surface, recommended to relocate the base point of that block to the center of the block).
+### Reset Block Scale
+Will reset a block that has been scaled to its default size.
+### Export and Link
+Exports a block to an external Rhino file, and then changes it to a linked block in the original Rhino file. Can be quick way to extract a block you have already created for someone else to work on.
 
 ## Legacy
 Functions from the first version of the PCPA Toolbar.
